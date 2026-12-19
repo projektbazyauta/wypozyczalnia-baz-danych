@@ -1,0 +1,150 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AC788102-386F-782D-24AA-BA728FC2F19D" name="Klienci">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>777279D1-30D1-5321-582B-A70ED6EBEA1A</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id klienta" id="5433D7C4-0C18-E9C7-67E0-5DA335684974">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>B6CBA63E-7416-377A-A51F-9A6BD112DCF6</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="imie" id="44BB7BCB-F222-C84E-0D80-239B85A3B020">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>BA87ED63-B3E6-0E97-4542-8AD16D2D0B9E</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nazwisko" id="61ECA766-E37C-E31A-1420-F29EAD6C0A8C">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>F4594116-C174-DE22-CE9C-91899D29696B</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pesel" id="91433371-ADB9-8064-95AD-C88664B8020C">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>66803879-9F4D-92CF-F55B-0DED52306316</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numer prawa jazdy" id="084966FB-CFFE-F851-F3CB-51C608012284">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>522EA02C-9A70-7237-45C2-4C20B2A9BE3F</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data waznosci prawa jazdy" id="4D9F099F-F279-6772-EC59-EAED57C36AC4">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>1874FA3A-A444-60A8-A964-0C737B7192F2</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefon" id="5187238A-2B71-0FA7-E2FC-D994BBEA510D">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>885D93D0-7BFF-9DCB-161B-0636551CAA02</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="556B53BD-3A69-B52B-A56B-8FE1467EDA51">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>E81FBB51-25D3-4DE3-8738-D5E8E4AF7840</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3F991ADE-F762-9162-94D5-450CCC67AC3D" name="Klienci PK">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>2C52500F-5AFD-EE30-3BEE-434898E486D2</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>5433D7C4-0C18-E9C7-67E0-5DA335684974</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,150 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="02F1C371-6A83-51CE-2DE5-5095900EB7E3" name="Rezerwacje">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>67526D7F-E27C-8E55-A269-A98252535ED0</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id rezerwacji" id="8F7208EE-D08B-11C4-B8E6-E4D11CEF14DA">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>6E6CD9AB-48C9-1CF1-7D89-6999229D9DA4</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id klienta" id="7AE8B669-4CF1-0F21-B3CC-73BED386E1C1">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>7B4B8214-B9F4-4FC2-31F2-9F418EF521D0</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>5433D7C4-0C18-E9C7-67E0-5DA335684974</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id samochodu" id="6CBF1DA7-C4B5-3313-6E46-3228FD1C4C4F">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>CD57EDFD-ACAD-C9C9-56E7-615D962A921F</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>B21CEB5F-2C6E-DB34-F925-42941C4BC229</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data utworzenia" id="F53BF1E3-20C0-7703-AD64-4C5DEBEF0DED">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>FD507402-DEC8-8B3B-21CE-D02B0A5E9403</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="planowana data odbioru" id="B44537F4-DEFF-7200-0777-7662DB96A1E6">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>A8591073-AF12-CA70-92C1-096BE8E3A352</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="planowana data zwrotu" id="732C116B-455C-6EF3-CF7F-98612AF8387A">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>5701AD48-B602-1516-5CD7-773F72B9F885</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status rezerwacji" id="2332023B-2676-92DA-6500-3B43C4C5DC94">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>2A824C03-FF4A-FE4C-4000-A31EC2D096C4</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id oddzialu" id="1A1688BE-4CD4-94C9-C09C-3E1E52DB7FD4">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:30:24 UTC</createdTime>
+<generatorID>C6385BFE-812E-E797-56BD-CEE6CB0AFC5A</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>EE18AD06-D197-BD7F-B273-CD249B641830</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B31DB10E-1CB7-9EF7-6722-36AA9E45113C" name="Rezerwacje PK">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>F01F8064-E0C9-3BE4-B60D-81D810F6F5FC</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>8F7208EE-D08B-11C4-B8E6-E4D11CEF14DA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

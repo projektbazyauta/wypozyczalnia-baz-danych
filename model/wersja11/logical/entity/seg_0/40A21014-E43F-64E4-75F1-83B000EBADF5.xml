@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="40A21014-E43F-64E4-75F1-83B000EBADF5" name="Klasy Pojazdow">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>3798832A-32F4-2802-8D31-7FA9667DFF18</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id klasy" id="87CFCE74-D8C4-0027-E1B4-DB202D0D8342">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>AB517A20-6261-5005-C839-B9AD556F0895</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nazwa klasy" id="B182C29A-6937-6A0B-7AE7-41579ED63DF1">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>0D61EB5B-82D8-2551-5A20-C8AC160555D7</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="opis" id="946FA9C5-CECB-87F5-A74F-359ED27E2243">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>96DBC3F4-E1EA-5E5F-E577-832D9DBEE61F</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="kaucja standardowa" id="E5A6EA9A-E913-201D-1640-B612C0EFA808">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>9756E444-8B5E-A9F5-63B8-EFCCAD37B113</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="25625ED5-62BF-1B60-4741-CB102FDD8058" name="Klasy Pojazdow PK">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>CCF39E4D-0E21-E24C-3C5D-CE00748EEB7D</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>87CFCE74-D8C4-0027-E1B4-DB202D0D8342</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

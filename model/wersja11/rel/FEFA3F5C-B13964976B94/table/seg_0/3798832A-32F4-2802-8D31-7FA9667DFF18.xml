@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3798832A-32F4-2802-8D31-7FA9667DFF18" name="Klasy_Pojazdow">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>32CBD7A7-E4B9-4944-3085-DA269DE6FC11</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_klasy" id="AB517A20-6261-5005-C839-B9AD556F0895">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>E5C1D031-9EB8-3A30-57DF-780091E7F9BF</importedID>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nazwa_klasy" id="0D61EB5B-82D8-2551-5A20-C8AC160555D7">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>6639F550-0315-CF65-9E2A-F486CAE471D4</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="opis" id="96DBC3F4-E1EA-5E5F-E577-832D9DBEE61F">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>02A7A082-E7BC-4CA9-04B4-8C9192600B55</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="kaucja_standardowa" id="9756E444-8B5E-A9F5-63B8-EFCCAD37B113">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>B9C90A84-6B24-6C11-CA8C-D3EE6BC3E0CE</importedID>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CCF39E4D-0E21-E24C-3C5D-CE00748EEB7D" name="Klasy_Pojazdow_PK">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>5FC838F8-0D1C-2732-79B9-52A4CC66ADB0</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AB517A20-6261-5005-C839-B9AD556F0895"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="22007755-715B-2F0B-5B23-B9CFCEC70F26" containerWithKeyObject="58AADA85-231A-CC5B-FB85-6D69052E50B5" localFKIndex="0000EAFA-E082-344E-19A2-CCD8238A1C29" name="Marki_Modele_FK">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>C6C04E5A-F40F-22ED-363D-FD4D1EED46C9</importedID>
+<referredTableLongName>Marki</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>33D57F4E-182D-1CD7-964F-106AFA5CE15B</referredTableID>
+<keyObject>A59A8510-6915-FD40-DF17-68194F676E6E</keyObject>
+<referredKeyID>A59A8510-6915-FD40-DF17-68194F676E6E</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_marki</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

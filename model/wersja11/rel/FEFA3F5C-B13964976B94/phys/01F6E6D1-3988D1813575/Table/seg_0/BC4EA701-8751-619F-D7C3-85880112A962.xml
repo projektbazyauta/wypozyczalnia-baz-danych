@@ -1,0 +1,68 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Ubezpieczenia" directorySegmentName="seg_0" id="BC4EA701-8751-619F-D7C3-85880112A962">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ubezpieczyciel" id="00B0B410-D38E-4FD1-976C-43E7DC3538FE">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="koszt" id="1A73B6B3-6FC4-86D8-D387-33A0CB82A47F">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="data_od" id="8A48171F-6FDD-B5D3-9791-110D710C6EA1">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_samochodu" id="8BF19B26-E1C9-10E4-8333-2FBB6B888441">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="data_do" id="CF790F89-8731-9F90-DA7A-D41BEAD9513E">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="numer_polisy" id="F064E155-9E3E-2A00-A8B8-8D0A2BCD59B9">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_ubezpieczenia" id="FB4F7234-C7DC-18F6-94A0-D908AE74514C">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="typ_polisy" id="FDABE0D9-8B45-283F-4ABC-E3F187326395">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Samochody_Ubezpieczenia_FK" id="13343ADA-E92B-1A89-6C66-38E4EE1B37BF">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Ubezpieczenia_PK" id="62A00594-DB65-51EB-B8B8-A831DD40C24D">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

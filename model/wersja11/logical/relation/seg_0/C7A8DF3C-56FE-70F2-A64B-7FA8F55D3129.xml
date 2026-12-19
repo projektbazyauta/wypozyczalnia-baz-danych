@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Oddzialy_Pracownicy_FK" directorySegmentName="seg_0" id="C7A8DF3C-56FE-70F2-A64B-7FA8F55D3129">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>A663C709-D6E5-85FA-16C8-AE1FC25B0516</generatorID>
+<notes><![CDATA[Pracownik należy do oddziału; nowy oddział może jeszcze nie mieć kadry.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>AF081424-6E86-1E40-CE7B-4956131CB9D2</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>65CD4569-DCB8-4C75-3A6C-CB7AC7680FAB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1F56FE46-005A-B3B5-8F41-D703032DA622</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

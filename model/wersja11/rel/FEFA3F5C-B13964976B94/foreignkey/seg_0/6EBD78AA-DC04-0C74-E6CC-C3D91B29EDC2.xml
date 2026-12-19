@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="6EBD78AA-DC04-0C74-E6CC-C3D91B29EDC2" containerWithKeyObject="050279E8-D11E-15D9-62A6-4304F2C46DC1" localFKIndex="E63B603E-F4A6-5752-2BA4-F089EE2522EB" name="Wypozyczenia_Platnosci_FK">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>84C00AF6-1215-B9FB-A504-EBFD63F0EB48</importedID>
+<referredTableLongName>Wypozyczenia</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2F7D20DC-021B-6009-7868-74302451EC24</referredTableID>
+<keyObject>1960A249-0370-51AA-B2B7-CC4826A2ABF1</keyObject>
+<referredKeyID>1960A249-0370-51AA-B2B7-CC4826A2ABF1</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_wypozyczenia</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

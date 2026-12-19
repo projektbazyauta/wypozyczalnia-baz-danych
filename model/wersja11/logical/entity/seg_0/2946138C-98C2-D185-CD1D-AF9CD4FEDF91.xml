@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2946138C-98C2-D185-CD1D-AF9CD4FEDF91" name="Marki">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>33D57F4E-182D-1CD7-964F-106AFA5CE15B</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id marki" id="BD529F5A-BDDB-7EC1-4CFC-501AC5A773D2">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>AB0F09BA-FF54-DA3C-7561-43309630C02E</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nazwa marki" id="0F0C2F78-AB7B-95BE-6CFB-373FC7593903">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>615D8041-1487-472A-B9F5-A9F2B3DAD080</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="kraj pochodzenia" id="01B16AD2-DE42-7694-A978-F0E169A9191C">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>B04DAC28-B38F-6C72-2395-323298189192</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F94774B6-3C27-5BA2-ED5A-D79E685BDF37" name="Marki PK">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>A59A8510-6915-FD40-DF17-68194F676E6E</generatorID>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BD529F5A-BDDB-7EC1-4CFC-501AC5A773D2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

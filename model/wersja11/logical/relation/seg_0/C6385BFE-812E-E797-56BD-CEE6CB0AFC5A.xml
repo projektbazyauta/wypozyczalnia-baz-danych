@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Oddzialy_Rezerwacje_FK" directorySegmentName="seg_0" id="C6385BFE-812E-E797-56BD-CEE6CB0AFC5A">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>DD5F9D16-3C07-C0BC-5737-3A988573BD43</generatorID>
+<notes><![CDATA[Rezerwacja wskazuje oddział odbioru; oddział może mieć 0 rezerwacji.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>AF081424-6E86-1E40-CE7B-4956131CB9D2</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>65CD4569-DCB8-4C75-3A6C-CB7AC7680FAB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>02F1C371-6A83-51CE-2DE5-5095900EB7E3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

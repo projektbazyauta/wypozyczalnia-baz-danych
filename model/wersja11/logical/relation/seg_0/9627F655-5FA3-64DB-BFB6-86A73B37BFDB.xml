@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Samochody_Serwisy_FK" directorySegmentName="seg_0" id="9627F655-5FA3-64DB-BFB6-86A73B37BFDB">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>C55207BD-BC36-529D-F30C-3CEFECC6EE55</generatorID>
+<notes><![CDATA[Serwis dotyczy konkretnego auta; nowe auto nie ma jeszcze historii napraw.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>488A3CC8-8FE5-C4E1-E5A0-5DD25A59117A</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A1A85024-BC56-BEF2-D687-9F59AB98176D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0550D968-C71A-6BE8-251A-A5DC27267B1D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

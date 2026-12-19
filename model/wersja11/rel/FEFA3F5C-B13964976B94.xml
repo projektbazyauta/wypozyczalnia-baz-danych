@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="FEFA3F5C-BD80-300B-CED1-B13964976B94" mainViewID="9F011A8B-74DE-E457-5D79-05D659BA6AA3">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:04:29 UTC</createdTime>
+<ownerDesignName>projekt_wersja1</ownerDesignName>
+<shouldBeOpen>true</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>plik2.sql</fileName>
+<pathName>D:\projekt bazy</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>

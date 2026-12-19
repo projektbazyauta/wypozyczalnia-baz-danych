@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Rezerwacje_Wypozyczenia_FK" directorySegmentName="seg_0" id="D7326A59-EEB9-026B-F6C4-C1E1BDD50AFC">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>22D54B4E-F412-FAC2-B190-2F028C2FD2B4</generatorID>
+<notes><![CDATA[Klient może wynająć auto „z ulicy” bez rezerwacji; rezerwacja może zostać anulowana.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>B31DB10E-1CB7-9EF7-6722-36AA9E45113C</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>02F1C371-6A83-51CE-2DE5-5095900EB7E3</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D0DA675B-3BE4-B01A-9768-99633D6669FB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

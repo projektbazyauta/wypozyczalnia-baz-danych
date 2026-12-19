@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="wersja11" id="C222EFD8-D721-5AE1-88A9-2A2730A2697E" version="3.5">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:04:28 UTC</createdTime>
+<ownerDesignName>projekt_wersja1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C222EFD8-D721-5AE1-88A9-2A2730A2697E</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="DF0BCBFD-C450-5CAF-68D8-D69A331CE167">
+<designStoragePath>D:\plik2</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

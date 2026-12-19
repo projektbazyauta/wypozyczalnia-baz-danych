@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Samochody_Wypozyczenia_FK" directorySegmentName="seg_0" id="BFAFD953-391C-F1F6-953D-C23F588B28CD">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>6718AF75-62F6-B44E-5D06-E0952069F3B3</generatorID>
+<notes><![CDATA[Wypożyczenie dotyczy konkretnego auta; nowe auto ma 0 wypożyczeń.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>488A3CC8-8FE5-C4E1-E5A0-5DD25A59117A</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A1A85024-BC56-BEF2-D687-9F59AB98176D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D0DA675B-3BE4-B01A-9768-99633D6669FB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

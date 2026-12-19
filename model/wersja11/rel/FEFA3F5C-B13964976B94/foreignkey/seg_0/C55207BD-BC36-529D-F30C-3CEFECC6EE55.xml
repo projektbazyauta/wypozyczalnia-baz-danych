@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C55207BD-BC36-529D-F30C-3CEFECC6EE55" containerWithKeyObject="69146C38-DC52-6879-1F57-426EE082C878" localFKIndex="FE25ADE6-BB58-ED02-F7FE-9EA1F468B972" name="Samochody_Serwisy_FK">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>3BEF068A-99BA-D7B8-453C-D2C17B2770F2</importedID>
+<referredTableLongName>Samochody</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F2C4C971-086F-F19A-559A-7FB7B1753096</referredTableID>
+<keyObject>ED4906A7-994B-AA83-BEDE-0836BEF2C7A2</keyObject>
+<referredKeyID>ED4906A7-994B-AA83-BEDE-0836BEF2C7A2</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_samochodu</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

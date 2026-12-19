@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Oddzialy_Samochody_FK" directorySegmentName="seg_0" id="C1F6D3A7-98F3-BEA3-46A7-567D42CC09B4">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>53A00CD1-8FDB-2838-3ECB-208527724D31</generatorID>
+<notes><![CDATA[Auto jest przypisane do oddziału; nowy oddział może jeszcze nie mieć aut.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>AF081424-6E86-1E40-CE7B-4956131CB9D2</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>65CD4569-DCB8-4C75-3A6C-CB7AC7680FAB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A1A85024-BC56-BEF2-D687-9F59AB98176D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

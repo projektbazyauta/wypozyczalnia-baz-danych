@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Modele" directorySegmentName="seg_0" id="58AADA85-231A-CC5B-FB85-6D69052E50B5">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="skrzynia_biegow" id="0A9C25DF-A3A0-81C3-E618-8C0C09EC5CE9">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nazwa_modelu" id="1D7AAB9D-C6B7-E81F-C65A-99C4C0FB66AB">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_modelu" id="304313A7-8815-24B4-955D-413AB175ACA1">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_klasy" id="5516C55A-9464-8814-CFF2-3E25E3D60877">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="rodzaj_paliwa" id="9A3DBDE8-0D99-DAA9-5154-146DFBB0154D">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_marki" id="D317E598-D2BB-BF25-B3AD-C5EC66DA5089">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="typ_nadwozia" id="DA67E6CF-533B-273B-0554-661B90E08F70">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="liczba_miejsc" id="F356F0BA-26AD-8EA7-5200-9F0524C95661">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="rok_wprowadzenia" id="F5BDBBDE-A1BE-19B6-2E27-ED75B75BD410">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Marki_Modele_FK" id="0000EAFA-E082-344E-19A2-CCD8238A1C29">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Klasy_Modele_FK" id="3ED636FA-7771-945B-6296-E28E857AD6FF">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Modele_PK" id="AD24D629-D18D-DCE0-617A-57454F9E0C29">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

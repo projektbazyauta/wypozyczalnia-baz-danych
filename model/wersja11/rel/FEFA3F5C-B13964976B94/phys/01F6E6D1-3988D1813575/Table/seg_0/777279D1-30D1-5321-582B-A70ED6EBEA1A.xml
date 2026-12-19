@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Klienci" directorySegmentName="seg_0" id="777279D1-30D1-5321-582B-A70ED6EBEA1A">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="data_waznosci_prawa_jazdy" id="1874FA3A-A444-60A8-A964-0C737B7192F2">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="numer_prawa_jazdy" id="522EA02C-9A70-7237-45C2-4C20B2A9BE3F">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="pesel" id="66803879-9F4D-92CF-F55B-0DED52306316">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="telefon" id="885D93D0-7BFF-9DCB-161B-0636551CAA02">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_klienta" id="B6CBA63E-7416-377A-A51F-9A6BD112DCF6">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="imie" id="BA87ED63-B3E6-0E97-4542-8AD16D2D0B9E">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="email" id="E81FBB51-25D3-4DE3-8738-D5E8E4AF7840">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nazwisko" id="F4594116-C174-DE22-CE9C-91899D29696B">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Klienci_PK" id="2C52500F-5AFD-EE30-3BEE-434898E486D2">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

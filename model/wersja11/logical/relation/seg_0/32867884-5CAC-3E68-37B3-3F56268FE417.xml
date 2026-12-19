@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Modele_Samochody_FK" directorySegmentName="seg_0" id="32867884-5CAC-3E68-37B3-3F56268FE417">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>A8B83397-CDD9-6569-C310-7A67BF638218</generatorID>
+<notes><![CDATA[Samochód jest konkretnym modelem; model może być w słowniku przed zakupem auta.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>198BC99A-8F93-F067-7E2E-E2EBF155853F</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E0BB5AB7-AE96-E623-6A8C-6D8EC35145DD</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A1A85024-BC56-BEF2-D687-9F59AB98176D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

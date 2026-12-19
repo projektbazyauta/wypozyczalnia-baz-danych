@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Wypozyczenia_Szkody_FK" directorySegmentName="seg_0" id="15F4FFC4-A389-49C4-514B-5A61C41A06FD">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>C1C9D3B5-7A43-58F8-B96C-6A04491676AF</generatorID>
+<notes><![CDATA[Szkoda jest przypisana do najmu; większość wypożyczeń kończy się bez szkód.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>D76A5F14-6356-5455-A772-11CC83770AE6</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D0DA675B-3BE4-B01A-9768-99633D6669FB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8D3EBDB0-67E9-4BC3-C174-CE8203970D01</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

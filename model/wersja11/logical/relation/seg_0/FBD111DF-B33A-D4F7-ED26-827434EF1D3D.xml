@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Platnosci_Faktury_FK" directorySegmentName="seg_0" id="FBD111DF-B33A-D4F7-ED26-827434EF1D3D">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>CD97AC3B-82BD-9134-432A-2AE78A896F0D</generatorID>
+<notes><![CDATA[Faktura dotyczy płatności; klient prywatny nie zawsze bierze fakturę (wystarczy paragon).]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>9A12A380-6990-355D-546A-D951CD256038</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0C8A06E4-B029-B436-D4FC-8C19B095EAAE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>363D9979-121E-5D4C-CED8-F090957033FA</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

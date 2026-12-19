@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7A9BFA63-9D76-FE15-AE0C-12E2392C2649" containerWithKeyObject="BC4EA701-8751-619F-D7C3-85880112A962" localFKIndex="13343ADA-E92B-1A89-6C66-38E4EE1B37BF" name="Samochody_Ubezpieczenia_FK">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>9ABFE3FD-1F56-C1B4-E98B-711105268C62</importedID>
+<referredTableLongName>Samochody</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F2C4C971-086F-F19A-559A-7FB7B1753096</referredTableID>
+<keyObject>ED4906A7-994B-AA83-BEDE-0836BEF2C7A2</keyObject>
+<referredKeyID>ED4906A7-994B-AA83-BEDE-0836BEF2C7A2</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_samochodu</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

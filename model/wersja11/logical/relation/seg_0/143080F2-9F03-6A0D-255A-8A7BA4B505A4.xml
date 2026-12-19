@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Klasy_Modele_FK" directorySegmentName="seg_0" id="143080F2-9F03-6A0D-255A-8A7BA4B505A4">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>582B4F54-2D47-3EC4-7BA4-A7A1396DA13B</generatorID>
+<notes><![CDATA[Model należy do klasy; nowo utworzona klasa może chwilowo nie mieć modeli.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>25625ED5-62BF-1B60-4741-CB102FDD8058</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>40A21014-E43F-64E4-75F1-83B000EBADF5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E0BB5AB7-AE96-E623-6A8C-6D8EC35145DD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

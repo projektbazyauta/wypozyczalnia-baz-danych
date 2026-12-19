@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Pracownicy_Wypozyczenia_FK" directorySegmentName="seg_0" id="DD729C7E-5E87-2F07-C4CF-9FD08CD7C4E7">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>05EA491C-83CA-B19A-779B-7ED6330EB7BA</generatorID>
+<notes><![CDATA[Wydanie auta musi obsłużyć pracownik; pracownik biurowy może mieć 0 wydań.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>C0ABF51A-E2B0-6746-4861-B699A8146568</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>1F56FE46-005A-B3B5-8F41-D703032DA622</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D0DA675B-3BE4-B01A-9768-99633D6669FB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

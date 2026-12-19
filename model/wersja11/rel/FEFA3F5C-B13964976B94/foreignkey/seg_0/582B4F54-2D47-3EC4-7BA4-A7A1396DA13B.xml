@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="582B4F54-2D47-3EC4-7BA4-A7A1396DA13B" containerWithKeyObject="58AADA85-231A-CC5B-FB85-6D69052E50B5" localFKIndex="3ED636FA-7771-945B-6296-E28E857AD6FF" name="Klasy_Modele_FK">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>A1400AF6-3686-6B2A-A926-066EEAC3C347</importedID>
+<referredTableLongName>Klasy_Pojazdow</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3798832A-32F4-2802-8D31-7FA9667DFF18</referredTableID>
+<keyObject>CCF39E4D-0E21-E24C-3C5D-CE00748EEB7D</keyObject>
+<referredKeyID>CCF39E4D-0E21-E24C-3C5D-CE00748EEB7D</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_klasy</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

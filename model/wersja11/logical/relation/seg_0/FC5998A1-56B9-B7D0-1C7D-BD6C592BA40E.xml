@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Samochody_Ubezpieczenia_FK" directorySegmentName="seg_0" id="FC5998A1-56B9-B7D0-1C7D-BD6C592BA40E">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>7A9BFA63-9D76-FE15-AE0C-12E2392C2649</generatorID>
+<notes><![CDATA[Polisa dotyczy auta; każde auto we flocie musi mieć min. 1 polisę (OC).]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>488A3CC8-8FE5-C4E1-E5A0-5DD25A59117A</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A1A85024-BC56-BEF2-D687-9F59AB98176D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>713B431D-24E3-A3B8-5E75-6CE7EACD5E2B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

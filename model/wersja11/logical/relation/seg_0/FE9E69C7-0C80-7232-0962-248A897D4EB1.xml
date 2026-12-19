@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Klienci_Adresy_FK" directorySegmentName="seg_0" id="FE9E69C7-0C80-7232-0962-248A897D4EB1">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>16799E96-9AB7-DB6D-17E6-08CC2F68F875</generatorID>
+<notes><![CDATA[Adres należy do klienta; każdy klient musi podać min. 1 adres do umowy.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>3F991ADE-F762-9162-94D5-450CCC67AC3D</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AC788102-386F-782D-24AA-BA728FC2F19D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B6D72666-0B3C-9BC4-DF4D-8A6C36583462</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

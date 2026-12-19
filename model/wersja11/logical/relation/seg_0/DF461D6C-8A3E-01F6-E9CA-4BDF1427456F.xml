@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Klasy_Cenniki_FK" directorySegmentName="seg_0" id="DF461D6C-8A3E-01F6-E9CA-4BDF1427456F">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>A3E6D908-E0C9-BC40-331A-96E379FC5E0A</generatorID>
+<notes><![CDATA[Cennik dotyczy klasy; każda klasa musi mieć min. 1 stawkę do wyceny najmu.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>25625ED5-62BF-1B60-4741-CB102FDD8058</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>40A21014-E43F-64E4-75F1-83B000EBADF5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B15E7EAA-C421-BD35-05BE-5DB4E9CCEDE4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

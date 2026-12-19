@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Marki_Modele_FK" directorySegmentName="seg_0" id="CA8B3301-C5B1-66E2-422A-4C35ED488CDE">
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:22 UTC</createdTime>
+<generatorID>22007755-715B-2F0B-5B23-B9CFCEC70F26</generatorID>
+<notes><![CDATA[Model musi mieć markę; marka w katalogu może istnieć bez dodanych modeli.]]></notes>
+<ownerDesignName>wersja11</ownerDesignName>
+<engineerTo>
+<item key="FEFA3F5C-BD80-300B-CED1-B13964976B94" value="true"/>
+</engineerTo>
+<sourcePk>F94774B6-3C27-5BA2-ED5A-D79E685BDF37</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2946138C-98C2-D185-CD1D-AF9CD4FEDF91</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E0BB5AB7-AE96-E623-6A8C-6D8EC35145DD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

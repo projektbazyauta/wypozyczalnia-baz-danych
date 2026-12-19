@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="05EA491C-83CA-B19A-779B-7ED6330EB7BA" containerWithKeyObject="2F7D20DC-021B-6009-7868-74302451EC24" localFKIndex="3DBF8E11-086F-68D1-59CE-854C177D9EF3" name="Pracownicy_Wypozyczenia_FK">
+<sourceDDLFile>plik2.sql</sourceDDLFile>
+<createdBy>Jakub</createdBy>
+<createdTime>2026-11-16 13:05:00 UTC</createdTime>
+<ownerDesignName>wersja11</ownerDesignName>
+<importedID>2F5343DF-7916-5429-FB3C-CD8F08C0D76E</importedID>
+<referredTableLongName>Pracownicy</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F95EC45D-AF8A-A7FF-DA4A-AE2CECC0F973</referredTableID>
+<keyObject>0D517FC3-C96D-E601-148D-C03C3556A092</keyObject>
+<referredKeyID>0D517FC3-C96D-E601-148D-C03C3556A092</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_pracownika</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
